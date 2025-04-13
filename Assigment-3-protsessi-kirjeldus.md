@@ -28,7 +28,7 @@ Pärast uurimist selgus, et selle põhjuseks oli määramata JDK tee. Kui seadis
 
 ## Teostamisel lihtne
 
-kõige sujuvamaks etapiks osutus mobiilikontrollide lisamine. Unreal Engine'i visuaalsed Blueprint tööriistad osutusid väga loogiliseks ja kasutajasõbralikuks. Joysticki ühendamine Event Graph'iga oli kiire ja arusaadav protsess – kõik vajalikud funktsioonid said hõlpsasti visuaalselt seadistatud. Kontrollid said kiiresti tööle.
+Кõige sujuvamaks etapiks osutus mobiilikontrollide lisamine. Unreal Engine'i visuaalsed Blueprint tööriistad osutusid väga loogiliseks ja kasutajasõbralikuks. Joysticki ühendamine Event Graph'iga oli kiire ja arusaadav protsess – kõik vajalikud funktsioonid said hõlpsasti visuaalselt seadistatud. Kontrollid said kiiresti tööle.
 
 ## Kokkuvõtte
 
