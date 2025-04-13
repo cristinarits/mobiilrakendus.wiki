@@ -8,8 +8,8 @@ Edasi algas töö mobiilikontrollide arendamiga. Selleks mängule on lisatud puu
 
 **Kontrollerite seadistamine:**
 
-![image](https://github.com/user-attachments/assets/b9711226-7a8a-424f-87d6-05053114c0d3)
-![image](https://github.com/user-attachments/assets/89676ca1-5954-4664-87fa-6ec8f000d8a4)
+![image](https://github.com/user-attachments/assets/b9711226-7a8a-424f-87d6-05053114c0d3 = 250x250)
+![image](https://github.com/user-attachments/assets/89676ca1-5954-4664-87fa-6ec8f000d8a4 = 250x250)
 
 
 Kasutajaliidese disain lähtus loogilisusest ja mobiilsete seadmete kasutusmugavusest. Kõik nupud on piisavalt suured ja paigutatud nii, et mängijal oleks lihtne navigeerida ja tegevusi sooritada.
