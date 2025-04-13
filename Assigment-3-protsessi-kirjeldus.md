@@ -17,7 +17,6 @@ Kasutajaliidese disain lähtus loogilisusest ja mobiilsete seadmete kasutusmugav
 **Tulemus:**
 
 <img src="https://github.com/user-attachments/assets/017c0d1b-cd4d-4ae1-bba2-5c5329eef594" width="700" height="500">
-![image](https://github.com/user-attachments/assets/017c0d1b-cd4d-4ae1-bba2-5c5329eef594)
 
 ## Raskused
 
