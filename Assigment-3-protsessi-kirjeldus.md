@@ -10,8 +10,7 @@ Edasi algas töö mobiilikontrollide arendamiga. Selleks mängule on lisatud puu
 
 
 <img src="https://github.com/user-attachments/assets/b9711226-7a8a-424f-87d6-05053114c0d3" width="700" height="500">
-![image](https://github.com/user-attachments/assets/b9711226-7a8a-424f-87d6-05053114c0d3)
-![image](https://github.com/user-attachments/assets/89676ca1-5954-4664-87fa-6ec8f000d8a4)
+<img src="https://github.com/user-attachments/assets/89676ca1-5954-4664-87fa-6ec8f000d8a4" width="700" height="500">
 
 
 
