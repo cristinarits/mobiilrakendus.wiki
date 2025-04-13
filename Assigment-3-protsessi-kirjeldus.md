@@ -7,9 +7,11 @@ Meie meeskond otsustas luua lihtsa shooter-tüüpi mängu. Selleks ei pidanud me
 Edasi algas töö mobiilikontrollide arendamiga. Selleks mängule on lisatud puutetundlik juhtimine, mis võimaldab mängu mugavalt kasutada mobiilseadmel. Ekraani vasak pool võimaldab joysticki abil mängijaga liikuda, samal ajal kui parem pool ekraanist võimaldab juhtida kaameravaadet. On ka lisatud nupud tulistamiseks ja muudeks tegevusteks. Kõik kasutajaliidese elemendid ja juhtimisloogika loodi Unreal Engine’i visuaalse Blueprint tööriista abil. Blueprint Event Graph’is sidusime juhtseadmete sündmused mänguloogikaga - näiteks joystick liikumise, nupuvajutuse ja kaameraliikumisega.
 
 **Kontrollerite seadistamine:**
-<img src="https://github.com/user-attachments/assets/b9711226-7a8a-424f-87d6-05053114c0d3" width="350" height="300">
-![image](https://github.com/user-attachments/assets/b9711226-7a8a-424f-87d6-05053114c0d3 = 250x250)
-![image](https://github.com/user-attachments/assets/89676ca1-5954-4664-87fa-6ec8f000d8a4 = 250x250)
+
+![image](https://github.com/user-attachments/assets/b9711226-7a8a-424f-87d6-05053114c0d3)
+![image](https://github.com/user-attachments/assets/89676ca1-5954-4664-87fa-6ec8f000d8a4)
+
+
 
 
 Kasutajaliidese disain lähtus loogilisusest ja mobiilsete seadmete kasutusmugavusest. Kõik nupud on piisavalt suured ja paigutatud nii, et mängijal oleks lihtne navigeerida ja tegevusi sooritada.
