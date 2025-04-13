@@ -11,12 +11,12 @@ Kasutajaliidese disain lähtus loogilisusest ja mobiilsete seadmete kasutusmugav
 **Kontrollerite seadistamine:**
 
 
-<img src="https://github.com/user-attachments/assets/b9711226-7a8a-424f-87d6-05053114c0d3" width="700" height="500">
-<img src="https://github.com/user-attachments/assets/89676ca1-5954-4664-87fa-6ec8f000d8a4" width="700" height="500">
+<img src="https://github.com/user-attachments/assets/b9711226-7a8a-424f-87d6-05053114c0d3" width="750" height="500">
+<img src="https://github.com/user-attachments/assets/89676ca1-5954-4664-87fa-6ec8f000d8a4" width="750" height="500">
 
 **Tulemus:**
 
-<img src="https://github.com/user-attachments/assets/017c0d1b-cd4d-4ae1-bba2-5c5329eef594" width="700" height="500">
+<img src="https://github.com/user-attachments/assets/017c0d1b-cd4d-4ae1-bba2-5c5329eef594" width="750" height="500">
 
 ## Raskused
 
