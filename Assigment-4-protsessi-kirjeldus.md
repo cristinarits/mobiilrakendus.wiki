@@ -28,11 +28,11 @@ Lisaks on olemas seos mikrofoni sisendi ja mängija objektide vahel. Mikrofoni a
 
 ## Raskused
 
-Töö käigus üheks keerulisemaks etapiks pli progress bar’i seadistamine ja selle sujuv liikumine vastavalt sisendile. Probleemiks osutus ka mikrofoni andmete ligipääs ja testimine erinevates keskkondades. Nendest väljakutsetest hoolimata valmis toimiv süsteem, mis suudab mikrofoni sisendi püüda, heli dubleerida ja sisendi põhjal visuaalset tagasisidet anda.
+Töö käigus üheks keerulisemaks etapiks oli progress bar’i seadistamine ja selle sujuv liikumine vastavalt sisendile. Probleemiks osutus ka mikrofoni andmete ligipääs ja testimine erinevates keskkondades. Nendest väljakutsetest hoolimata valmis toimiv süsteem, mis suudab mikrofoni sisendi püüda, heli dubleerida ja sisendi põhjal visuaalset tagasisidet anda.
 
 ## Teostamisel lihtne
 
-
+Üks lihtsamini teostatavaid osi ülesandes oli Widgeti loomine ja ekraanile kuvamine.
 
 ## Kokkuvõte
 
