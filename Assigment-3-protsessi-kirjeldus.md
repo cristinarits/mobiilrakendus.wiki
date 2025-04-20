@@ -34,7 +34,7 @@ Pärast uurimist selgus, et selle põhjuseks oli määramata JDK tee. Kui seadis
 
 Kogu lahenduse testimisel mobiilseadme emulaatoris toimisid kõik lisatud funktsioonid ootuspäraselt. Mängu kontrollid olid tundlikud ja täpsed, sündmuste haldus Blueprintides töötas korrektselt ning kasutajaliides oli visuaalselt arusaadav ja hästi toimiv. Vaatamata algsetele tehnilistele raskustele tuli välja ülesande edukalt lahendada ning luua toimiva prototüübi mängust koos mitmetasandilise lahenduse, sündmuste halduse ja kasutajaliidesega.
 
-# ASSIGMENT UPDATE
+# UPDATE
 
 Nüüd projektile on lisatud skoorisüsteem, mis võib olla kasutatud meie projektis, et pakkuda mängijale tagasisidet mängu protsessis. Selleks on loodud uus **TargetGame GameMode**, kus on defineeritud **variable CurrentScore** ning loodud **Custom Event** nimega "AddScore", mille abil lisatakse skoorile +1 punkt iga pihtasaamise eest. **Print String** funktsioon oli lisatud testimise eesmärgil – see võimaldas visuaalselt kontrollida, kas skoorisüsteem töötab korrektselt.
 
