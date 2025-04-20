@@ -36,19 +36,19 @@ Kogu lahenduse testimisel mobiilseadme emulaatoris toimisid kõik lisatud funkts
 
 # UPDATE
 
-Nüüd projektile on lisatud skoorisüsteem, mis võib olla kasutatud meie projektis, et pakkuda mängijale tagasisidet mängu protsessis. Selleks on loodud uus **TargetGame GameMode**, kus on defineeritud **variable CurrentScore** ning loodud **Custom Event** nimega "AddScore", mille abil lisatakse skoorile +1 punkt iga pihtasaamise eest. **Print String** funktsioon oli lisatud testimise eesmärgil – see võimaldas visuaalselt kontrollida, kas skoorisüsteem töötab korrektselt.
+Nüüd projektile on lisatud skoorisüsteem, et pakkuda mängijale tagasisidet mängu protsessis, mis võib olla kasutatud edasiseks mänguloogika ja mängumehaanika laiendamiseks. Algudeks pidime looma uus **TargetGame GameMode**, kus on defineeritud **variable CurrentScore** ning looma **Custom Event** nimega "AddScore", mille abil lisatakse skoorile +1 punkt iga pihtasaamise eest. **Print String** funktsioon oli lisatud testimise eesmärgil – see võimaldas visuaalselt kontrollida, kas skoorisüsteem töötab korrektselt.
 
-![image](https://github.com/user-attachments/assets/c95c8074-4ceb-4de5-8a84-3ec7ec137388)
+<img src="https://github.com/user-attachments/assets/c95c8074-4ceb-4de5-8a84-3ec7ec137388" width="750" height="500">
 
 Arenduse käigus ilmnes probleem, et sama targetit (märklauaobjekti) oli võimalik korduvalt tabada ja iga tabamus lisas uuesti punkte. Selle vältimiseks on loodud boolean-tüüpi **variable IsHit**, mis on lisatud kontrolliks **Cast To BP_FirstPersonProjectile** ja **Cast To GM_TargetGame** vahele. Selle lahenduse abil kontrollitakse, kas projectile on targetit juba tabanud – kui **IsHit == true**, ei lisata skoorile enam punkte.
 
 
-![image](https://github.com/user-attachments/assets/db4e30b3-216c-40c1-97e9-cd2bf57e239a)
+<img src="https://github.com/user-attachments/assets/db4e30b3-216c-40c1-97e9-cd2bf57e239a" width="750" height="500">
 
 
 Edasi lõime eraldi blueprint **BP_Target**, mis vastutab targeti käitumise eest. Selles kontrollitakse, kas kuul (projectile) tabas targetit ning vajadusel käivitatakse skoori lisamine, kui IsHit == false.
 
-![image](https://github.com/user-attachments/assets/5a870f95-6cb1-46ba-afb4-1989e37ffea7)
+<img src="https://github.com/user-attachments/assets/5a870f95-6cb1-46ba-afb4-1989e37ffea7" width="750" height="500">
 
 
 Et mängija näeks oma skoori reaalajas, lõime uus kasutajaliidese **widget WBP_UI**, kus nurka kuvatakse tekst "Score:". Selleks muutsime olemasolevat **GM_TargetGame blueprinti**, et mängu käivitamisel:
@@ -59,7 +59,7 @@ Et mängija näeks oma skoori reaalajas, lõime uus kasutajaliidese **widget WBP
 
 * Add to Viewport – lisab loodud kasutajaliidese mängija ekraanile nähtavaks.
 
-![image](https://github.com/user-attachments/assets/e1b004cf-6577-4812-9167-b9584c103389)
+<img src="https://github.com/user-attachments/assets/e1b004cf-6577-4812-9167-b9584c103389" width="750" height="500">
 
 
 Tänu nendele uuendustele sai mäng skoorisüsteemi ning visuaalse tagasiside skoori kohta, mis muudab mängu mängitavamaks ja sihipärasemaks. Lahendus töötab korrektselt ning annab tugeva aluse edasiseks mänguloogika ja mängumehaanika laiendamiseks.
