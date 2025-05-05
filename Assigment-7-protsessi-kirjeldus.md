@@ -32,7 +32,8 @@ Avaneb widget, mis kuvab vastuvõetud fakti tekstina.
 Lisatud sulgemisnupp, mis võimaldab kasutajal vidina peita. Järgmise fakti jaoks on ka nupp.
 
 **Mis oli raske**
-Suurim väljakutse tekkis Blueprinti JSON-i töötlemise etapis. Alguses oli ebaselge, kuidas täpselt vastusest konkreetset väärtust saada – näiteks fakti. Lahendus leiti funktsiooni Get Field from JSON Object abil, kus vajalik võti ("fakt") sisestatakse käsitsi.
+Algusel rakse oli Blueprinti JSON-i töötlemise etap. Oli ebaselge, kuidas täpselt vastusest konkreetset väärtust saada – näiteks fakti. Lahendus leiti funktsiooni Get Field from JSON Object abil, kus vajalik võti ("fakt") sisestatakse käsitsi.
+Ja siis POST request ei ole tehtud. Unreal Engine crashib.
 **Mis oli lihtne**
 Vidina loomine ja selle linkimine Trigger Boxiga oli lihtne tänu Unreal Engine'i hõlpsasti kasutatavale Blueprint visuaalsüsteemile. Samuti saab Blueprintsil REST-päringu seadistada sisseehitatud tööriistade abil üsna lihtsalt.
 
