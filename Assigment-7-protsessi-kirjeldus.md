@@ -22,7 +22,11 @@ Mängumaailma on paigutatud päästikkarp.
 Kui mängija sinna siseneb, käivitub sündmus.
 HTTP GET-päring saadetakse aadressile https://catfact.ninja/fact.
 Faktivõtme väärtus ekstraheeritakse vastuvõetud JSON-vastusest.
-Avaneb vidin, mis kuvab vastuvõetud fakti tekstina.
+![image](https://github.com/user-attachments/assets/7b72298d-619e-415c-8aba-30ad0307fc06)
+
+Avaneb widget, mis kuvab vastuvõetud fakti tekstina.
+![image](https://github.com/user-attachments/assets/eea5c1a8-c4a3-461c-98e1-4bdaaef90c11)
+
 Lisatud sulgemisnupp, mis võimaldab kasutajal vidina peita. Järgmise fakti jaoks on ka nupp.
 
 **Mis oli raske**
