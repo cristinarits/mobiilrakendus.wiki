@@ -6,9 +6,13 @@ Augmenteeritud reaalsuse (AR) rakenduse loomine Unreal Engine’is algas vajalik
 
 Järgmisena oli loodud uus AR-kaart nimega ARMap, alustades tühjast tasemest (Empty Level). Sellele lisasime testimiseks ühe kuubi, mille paigutasime maailma keskpunkti (0,0,0). Kuubi varustasime Unlit materjaliga, mis AR-rakenduses töötab hästi, kuna ei sõltu valgusallikatest. See samm oli samuti lihtne ja loogiline, kuna materjali seaded ja objektide paigutamine on Unreal Engine’is kasutajasõbralikud.
 
+![image](https://github.com/user-attachments/assets/e56b779a-e392-4e41-aee7-d520d16ff9d9)
+
 Veidi rohkem tähelepanu nõudis ARSessionConfig andmeobjekti loomine. Kuigi andmeobjekti loomise protsess oli arusaadav (paremklõps > Miscellaneous > Data Asset > ARSessionConfig), siis õigete sätete valimine (nt "Session Type: World", "Enable Automatic Camera Overlay") nõudis eelnevat uurimist ja dokumentatsiooni lugemist. See osa osutus mõõdukalt keeruliseks, kuna vale seadistus võis takistada AR-i korrektset toimimist.
 
 ARPawn-i loomine ja seadistamine oli samuti üsna tehniline. SceneComponenti/ArrowComponenti ja Camera-komponendi lisamine ei olnud keeruline, kuid veendumine, et kaamera on õigesti aktiveeritud ("Auto Activate") oli oluline, et tagada AR-i töökindlus. See osa nõudis rohkem tähelepanu detailidele, kuid polnud liialt keeruline.
+
+![image](https://github.com/user-attachments/assets/6958ca66-52a4-426d-b367-feb65eb86925)
 
 ARGameMode ja kaardi seadistamine toimus sujuvalt – uus GameMode Blueprint loodi ning määrati ARPawn vaikeks Pawniks. Samuti määrati see ARMap tasemel vaikimisi GameMode'iks. See oli taas suhteliselt lihtne, kuna Unreal Engine pakub sellele hea toe läbi selge liidese.
 
@@ -18,16 +22,13 @@ Kõige keerulisem ja probleemsem osa oli see, et seadme kaamerapilt ei renderdun
 
 ## Teostamisel lihtne
 
-Pluginate lisamine ja seadistamine
-
-Kaardi ja objektide loomine
-
-Materjalide ja GameMode seadistamine
+* Pluginate lisamine ja seadistamine
+* Kaardi ja objektide loomine
+* Materjalide ja GameMode seadistamine
 
 ## Raskused
 
-ARSessionConfig korrektne seadistamine
+* ARSessionConfig korrektne seadistamine
+* Kaamera tausta renderdamise probleemide lahendamine
+* ARPawn’i detailne ülesehitus
 
-Kaamera tausta renderdamise probleemide lahendamine
-
-ARPawn’i detailne ülesehitus
