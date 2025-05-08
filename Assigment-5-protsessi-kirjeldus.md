@@ -1,3 +1,34 @@
 # Assigment 5
 
 ## Üldine kirjeldus
+
+Augmenteeritud reaalsuse (AR) rakenduse loomine Unreal Engine’is algas vajalike pluginate installimisega. AR Utilities ja Google ARCore pluginad osutusid lihtsasti leitavaks ja installitavaks. Pärast nende lubamist taaskäivitati Unreal Engine, mis rakendas muudatused korrektselt – see etapp oli suhteliselt lihtne ja sirgjooneline.
+
+Järgmisena oli loodud uus AR-kaart nimega ARMap, alustades tühjast tasemest (Empty Level). Sellele lisasime testimiseks ühe kuubi, mille paigutasime maailma keskpunkti (0,0,0). Kuubi varustasime Unlit materjaliga, mis AR-rakenduses töötab hästi, kuna ei sõltu valgusallikatest. See samm oli samuti lihtne ja loogiline, kuna materjali seaded ja objektide paigutamine on Unreal Engine’is kasutajasõbralikud.
+
+Veidi rohkem tähelepanu nõudis ARSessionConfig andmeobjekti loomine. Kuigi andmeobjekti loomise protsess oli arusaadav (paremklõps > Miscellaneous > Data Asset > ARSessionConfig), siis õigete sätete valimine (nt "Session Type: World", "Enable Automatic Camera Overlay") nõudis eelnevat uurimist ja dokumentatsiooni lugemist. See osa osutus mõõdukalt keeruliseks, kuna vale seadistus võis takistada AR-i korrektset toimimist.
+
+ARPawn-i loomine ja seadistamine oli samuti üsna tehniline. SceneComponenti/ArrowComponenti ja Camera-komponendi lisamine ei olnud keeruline, kuid veendumine, et kaamera on õigesti aktiveeritud ("Auto Activate") oli oluline, et tagada AR-i töökindlus. See osa nõudis rohkem tähelepanu detailidele, kuid polnud liialt keeruline.
+
+ARGameMode ja kaardi seadistamine toimus sujuvalt – uus GameMode Blueprint loodi ning määrati ARPawn vaikeks Pawniks. Samuti määrati see ARMap tasemel vaikimisi GameMode'iks. See oli taas suhteliselt lihtne, kuna Unreal Engine pakub sellele hea toe läbi selge liidese.
+
+## Raskus ja probleemid
+
+Kõige keerulisem ja probleemsem osa oli see, et seadme kaamerapilt ei renderdunud AR-sessiooni taustale, kuigi sessioon ise toimis (kuup ilmus ja oli ankurdatud). Probleemi põhjuseks võis olla vale ARSessionConfig säte või AR-kaamera renderdamise viga. Selle vea diagnoosimine oli keeruline, kuna ei esinenud otseseid veateateid ning dokumentatsioon antud probleemi kohta oli piiratud. See tähendas, et tuli katsetada erinevaid seadistusi ja kontrollida, kas kaamera overlay oli lubatud ja kas rakendus töötas õiges seadme kontekstis (nt Android-seade, mis toetab ARCore'i).
+
+## Kokkuvõte
+### Lihtsaks osutusid:
+
+Pluginate lisamine ja seadistamine
+
+Kaardi ja objektide loomine
+
+Materjalide ja GameMode seadistamine
+
+### Keeruliseks osutusid:
+
+ARSessionConfig korrektne seadistamine
+
+Kaamera tausta renderdamise probleemide lahendamine
+
+ARPawn’i detailne ülesehitus
