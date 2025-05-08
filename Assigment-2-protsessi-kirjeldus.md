@@ -1,6 +1,4 @@
-**Assigment 2 **
-
-Assigment 2
+## Assigment 2 
 
 
 Blueprint on Unreal Engine'i visuaalne skriptimissüsteem, mis põhineb C++-il ja ei ole iseseisev programmeerimiskeel. See skriptimissüsteem võimaldab mängude ja rakenduste loogikat ehitada ilma traditsioonilist koodi kirjutamata. Kui inimene on harjunud tavaliste programmeerimiskeeltega nagu C++, C# või JavaScript, siis Blueprint tundub esmapilgul väga teistsugune. Tekstiredaktori asemel töötad graafilises keskkonnas, kus vead jooni plokkide vahele ja vaatad, kuidas andmed liiguvad.  Põhimõtteliselt on see nagu pusle kokkupanek – loogika pannakse kokku sõlmedest, mis on omavahel ühendatud. Blueprintiga on see protsess palju visuaalsem, kui koodi kirjutamisel: kasutajal on juba valmis pusletükid (sõlmed), mida saab lihtsalt kokku ühendada. See teeb mänguarenduse palju kiiremaks ja intuitiivsemaks. Alguses võib tunda Blueprinti kasutamine raskeks, aga kui anda sellele piisavalt aega ja harjutada, siis saab selgeks kuidas seal kõik töötab. Ei saa öelda, et see Blueprinti kasutamine sobib kõikide projektide jaoks, kuna kui tegevus on mingi suure projektiga siis võib Blueprint muutuda raskesti hallatavaks.
