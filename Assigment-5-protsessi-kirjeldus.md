@@ -16,8 +16,7 @@ ARGameMode ja kaardi seadistamine toimus sujuvalt – uus GameMode Blueprint loo
 
 Kõige keerulisem ja probleemsem osa oli see, et seadme kaamerapilt ei renderdunud AR-sessiooni taustale, kuigi sessioon ise toimis (kuup ilmus ja oli ankurdatud). Probleemi põhjuseks võis olla vale ARSessionConfig säte või AR-kaamera renderdamise viga. Selle vea diagnoosimine oli keeruline, kuna ei esinenud otseseid veateateid ning dokumentatsioon antud probleemi kohta oli piiratud. See tähendas, et tuli katsetada erinevaid seadistusi ja kontrollida, kas kaamera overlay oli lubatud ja kas rakendus töötas õiges seadme kontekstis (nt Android-seade, mis toetab ARCore'i).
 
-## Kokkuvõte
-### Lihtsaks osutusid:
+## Raskused
 
 Pluginate lisamine ja seadistamine
 
@@ -25,7 +24,7 @@ Kaardi ja objektide loomine
 
 Materjalide ja GameMode seadistamine
 
-### Keeruliseks osutusid:
+## Teostamisel lihtne
 
 ARSessionConfig korrektne seadistamine
 
