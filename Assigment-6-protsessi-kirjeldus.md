@@ -12,15 +12,15 @@ Meie lahendus keskendus esmalt mängija positsiooni salvestamisele ning selle hi
 
 Tööd alustasime salvestusklassist ning liikusime edasi funktsioonide lisamise juurde mängija tegelaskujule (FirstPersonCharacter). Funktsioonid võimaldavad mängu sees salvestada ja laadida mängija positsiooni.
 
-### Funktsioon positsiioni salvestamiseks:
+**Funktsioon positsiioni salvestamiseks:**
 
 ![image](https://github.com/user-attachments/assets/b7b86809-ec24-417f-8a5d-df954fc6d349)
 
-### Funktsioon positsiooni laadimiseks:
+**Funktsioon positsiooni laadimiseks:**
 
 ![image](https://github.com/user-attachments/assets/6a341063-82ce-478e-ac59-f0e60df5e5d9)
 
-### Kõik muutujad ja funktsioonid:
+**Kõik muutujad ja funktsioonid:**
 
 ![image](https://github.com/user-attachments/assets/4e07c480-390d-4f66-9d6d-3167c92addbd)
 
