@@ -1,3 +1,5 @@
+# Osalejad: kõik
+
 # Assigment 6
 
 Andmete hoidmine ja ligipääs mobiiliseadmes. Tuleb luua personaalsete sättete leht kus salvestatakse info lokaalselt. Samuti eraldi salvestamis võimalus pildile kaamerast või lõppkasutaja tekstile failina, kas otse telefonile mällu. Peale rakenduse sulgemist peab uuesti olema võimalus sellele ligipääseda.
