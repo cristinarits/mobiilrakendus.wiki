@@ -1,3 +1,5 @@
+# Osalejad: kõik
+
 # Assigment 5
 
 ## Üldine kirjeldus
