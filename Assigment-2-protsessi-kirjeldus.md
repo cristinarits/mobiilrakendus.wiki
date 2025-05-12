@@ -1,4 +1,4 @@
-### Osalejad: kõik
+# Osalejad: kõik
 
 ## Assigment 2 
 
