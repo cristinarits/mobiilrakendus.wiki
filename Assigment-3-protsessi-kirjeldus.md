@@ -1,3 +1,5 @@
+# Osalejad: kõik
+
 # Assigment 3
 
 ## Üldine kirjeldus
