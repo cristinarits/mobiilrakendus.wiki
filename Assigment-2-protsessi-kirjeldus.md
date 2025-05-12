@@ -1,6 +1,6 @@
 # Osalejad: kõik
 
-## Assigment 2 
+# Assigment 2 
 
 Looge dokumentatsioon ülevaade programmeerimise keelest mida teie kasutate antud rakenduse loomisel.  Kuidas see erineb teie tavapärasest keeltest mida teie olete kasutanud, mis keeltega see on sarnane. Kui see on üldkasutatav keel nagu JS või C#, siis fokuseerige keerukamatele omadustele, mida tavaliselt ei kippunud kasutama teiste rakenduste loomisel teistel platvormidel/raamistikel, aga samas keeles. Võite rääkida natuke ka kasutatavate teekide eripärast vajadusel.
 
