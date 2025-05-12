@@ -1,3 +1,5 @@
+# Osalejad: kõik
+
 # Assigment 4
 
 Mikrofoni, kaamera, andurite kasutamine. Väljundseadmete kasutamine. Püüdke ligi saada ühele või enamale anduritest ja kuvage see eraldi lehel. Võimalusel püüdke töödelda neid andmeid. 
