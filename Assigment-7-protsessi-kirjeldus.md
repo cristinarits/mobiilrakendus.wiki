@@ -1,6 +1,10 @@
 # Osalejad: kõik
 
-# Assigment 7 protsessi kirjeldus
+## Assigment 7
+
+Võrgulahenduste koostamine. Ühendage teie mobiili rakendus välise serveriga nii, et saaks saada ja kuvada saadut teksti ja pilte ning saata informatsiooni nagu tekst. Allikas (reeglina veebi/api link/aadress) ja protokoll (REST HTTP, SOAP jne) on teie valida, kui puudub võite kasutada: reqres.in ja see kasutab RESTi HTTP protokolli. Saatmist võib fakida ainult serveri poolt. 
+
+## Üldine kirjeldus
 
 Selles ülesandes tuli luua mobiilirakendus, mis ühendub REST API kaudu välise serveriga (nt [reqres.in]), võtab vastu ja kuvab teksti/pilte, saadab andmeid (nt teksti). 
 
