@@ -1,4 +1,4 @@
-# Osalejad: kõik
+# Osalejad: Marina ja Cristina
 
 # Assigment 3
 
