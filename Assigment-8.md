@@ -26,5 +26,10 @@ Mängu lõpu loogika on väljatöötamisel. Plaanis on, et mäng lõpeb kas eduk
 
 Projektis on olemas toimiv peamenüü. Selle kaudu saab alustada uut mängu või väljuda mängust. Menüüsüsteem töötab stabiilselt.
 
+## Füüsiline seadme
+
+Mäng töötab füüsilises seadmes korralikult
+
+
 
 
