@@ -1,4 +1,4 @@
-# Osalejad: kõik
+# Osalejad: Dmitrii ja Eliana
 
 # Assigment 4
 
