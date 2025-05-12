@@ -2,6 +2,8 @@
 
 # Assigment 3
 
+Looge mitmeleheline lahendus (Unity ja UE5 puhul see võib liikuda leveli või UI tasemel). Vaadake kuidas teie hallate sündmusi. Ja disainige esialgne kasutajaliides oma rakendusele ja rakendage see.
+
 ## Üldine kirjeldus
 
 Meie meeskond otsustas luua lihtsa shooter-tüüpi mängu. Selleks ei pidanud me alustama täiesti tühjalt kohalt, kuna Unreal Engine 5 pakub vastavat valmis malli. Kasutasime seda alusena ja kohandasime selle vastavalt oma ideedele. Mäng algab stseenis, kus mängija on mängutsoonis ning tema ees asub relv. Kui mängija läheneb relvale, võtab tegelane selle automaatselt kätte ning saab hakata tulistama sinist kuubikut. Kui kuubikule pihta saadakse, reageerib see füüsiliselt ja lendab eemale. See lahendus annab meie projektile esmase interaktiivsuse ja mänguloogika aluse.
