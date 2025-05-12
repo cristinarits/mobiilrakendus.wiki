@@ -1,10 +1,10 @@
 Eliana Leonova. 
-Sel nädalal proovisin käivitada meie projekti iOS-simulaatoris kasutades Unreal Engine'it. Paigaldasin kõik vajalikud komponendid ja proovisin erinevaid Unreal Engine’i versioone, et simulaatori tööle saada.
+Sel nädalal proovisin käivitada meie projekti iOS-еmulaatoris kasutades Unreal Engine'it. Paigaldasin kõik vajalikud komponendid ja proovisin erinevaid Unreal Engine’i versioone, et еmulaatori tööle saada.
 
 Projekti seadetes aktiveerisin valiku "Enable IOS Simulator Support", kuna see on vajalik, et projekt töötaks ilma füüsilist seadet (iPhone’i) ühendamata. Kuid niipea kui ma selle linnukese panen, ilmub viga, mis takistab mul edasi töötamast.
 Kui ma seda linnukest ei pane, siis projekt käivitub, aga ma pean oma telefoni ühendama – ja see ei ole enam simulaator.
 
-Lisan allpool ekraanipildi veast, mis ilmub, kui üritan iOS-simulaatori tuge aktiveerida. Kahjuks olen proovinud mitmeid lahendusi, sealhulgas:
+Lisan allpool ekraanipildi veast, mis ilmub, kui üritan iOS-еmulaatori tuge aktiveerida. Kahjuks olen proovinud mitmeid lahendusi, sealhulgas:
 
 Unreal Engine’i uuesti paigaldamist,
 
