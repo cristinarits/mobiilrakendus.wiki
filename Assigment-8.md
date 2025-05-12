@@ -1,6 +1,6 @@
 # Lõpuprojekti hetkeseis (12.05.2025)
 
-Arendamisel on õudusmäng stales'i elementidega. Mängija juhib tegelast, kes on lõksus majas ja keda jälitab vaenulik tehisintellektil põhinev vastane – nn "koletis". Peamine eesmärk on ellu jääda, vältides vaenlasega kokkupõrkeid, leida võtme tükid ning põgeneda. Mängija peab uurima ümbrust, peituma varjualustesse, vältima lõkse ja koguma võtmeosad, mis on vajalikud põgenemiseks. Hetkeseisuga on projektis realiseeritud põhilised mängumehaanikaid: jälitav AI, peidukohad, helipõhised trigger'id, interaktiivsed esemed ja peamenüü.
+Arendamisel on õudusmäng stealth'i elementidega. Mängija juhib tegelast, kes on lõksus majas ja keda jälitab vaenulik tehisintellektil põhinev vastane – nn "koletis". Peamine eesmärk on ellu jääda, vältides vaenlasega kokkupõrkeid, leida võtme tükid ning põgeneda. Mängija peab uurima ümbrust, peituma varjualustesse, vältima lõkse ja koguma võtmeosad, mis on vajalikud põgenemiseks. Hetkeseisuga on projektis realiseeritud põhilised mängumehaanikaid: jälitav AI, peidukohad, helipõhised trigger'id, interaktiivsed esemed ja peamenüü.
 
 ## Vaenlase tehisintellekt (AI)
 
