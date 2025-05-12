@@ -1,6 +1,6 @@
 # Osalejad: kõik
 
-**Assigment 7 protsessi kirjeldus**
+# Assigment 7 protsessi kirjeldus
 
 Selles ülesandes tuli luua mobiilirakendus, mis ühendub REST API kaudu välise serveriga (nt [reqres.in]), võtab vastu ja kuvab teksti/pilte, saadab andmeid (nt teksti). 
 
@@ -33,7 +33,8 @@ Avaneb widget, mis kuvab vastuvõetud fakti tekstina.
 
 Lisatud sulgemisnupp, mis võimaldab kasutajal vidina peita. Järgmise fakti jaoks on ka nupp.
 
-**Mis oli raske**
+## Raskused
+
 Algusel rakse oli Blueprinti JSON-i töötlemise etap. Oli ebaselge, kuidas täpselt vastusest konkreetset väärtust saada – näiteks fakti. Lahendus leiti funktsiooni Get Field from JSON Object abil, kus vajalik võti ("fakt") sisestatakse käsitsi.
 Ja siis POST request ei ole tehtud. Unreal Engine crashib.
 **Mis oli lihtne**
