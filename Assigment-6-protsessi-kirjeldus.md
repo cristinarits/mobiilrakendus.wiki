@@ -1,4 +1,4 @@
-# Osalejad: kõik
+# Osalejad: German ja Cristina
 
 # Assigment 6
 
