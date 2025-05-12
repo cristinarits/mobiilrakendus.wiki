@@ -1,1 +1,1 @@
-Siin Wiki's te saate leida mobiilrakenduse ülesannete dokumentatsioonid.
+Siin Wiki's te saate leida kõik mobiilrakenduse ülesannete dokumentatsioonid.
