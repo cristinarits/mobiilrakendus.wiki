@@ -1,1 +1,1 @@
-q
+# Lõpuprojekti seisund 12.05.2025
