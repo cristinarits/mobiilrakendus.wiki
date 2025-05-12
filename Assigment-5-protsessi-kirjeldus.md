@@ -2,6 +2,8 @@
 
 # Assigment 5
 
+Augmenteeritud reaalsus. Looge uus leht augmenteeritud reaalsusega, mis võib kasutada mõnda template näidet aga sellisel juhul peate lisama mingit omapära.
+
 ## Üldine kirjeldus
 
 Augmenteeritud reaalsuse (AR) rakenduse loomine Unreal Engine’is algas vajalike pluginate installimisega. AR Utilities ja Google ARCore pluginad osutusid lihtsasti leitavaks ja installitavaks. Pärast nende lubamist taaskäivitati Unreal Engine, mis rakendas muudatused korrektselt – see etapp oli suhteliselt lihtne ja sirgjooneline.
