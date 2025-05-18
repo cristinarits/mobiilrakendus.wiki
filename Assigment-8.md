@@ -32,7 +32,7 @@ Projektis on olemas toimiv peamenüü. Selle kaudu saab alustada uut mängu või
 
 Mäng töötab füüsilises seadmes korralikult
 
-# Lõpuprojekti lõppversioon (19.05.2025)
+# UPDATE! Lõpuprojekti lõppversioon (19.05.2025)
 
 
 
