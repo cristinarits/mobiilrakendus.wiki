@@ -34,7 +34,7 @@ Mäng töötab füüsilises seadmes korralikult
 
 # UPDATE! Lõpuprojekti lõppversioon (19.05.2025)
 
-## Vaenlase AI 
+## Vaenlase tehisintellekt (AI) 
 
 Nüüd ei liigu vaenlase AI enam niisama ringi, vaid patrullib kindlal alal, kuni kuuleb päästiku (trigger’i) aktiveerumist — mängija astub klaasikildudele. Seejärel suundub AI heli ehk mängija poole. Kui mängija jõuab peitu (kappi või voodi alla), kaotab AI sihtmärgi ja lõpetab jälitamise.
 
