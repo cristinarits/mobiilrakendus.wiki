@@ -14,7 +14,7 @@ Mängus saab tegelane varjuda kappidesse ja voodi alla. Varjatud olekus muutub t
 
 ## Heli trigger (purustatud klaas)
 
-Kaardile on paigutatud helilõkse – purustatud klaasi killud. Nendele astudes kostab heli, mida AI tõlgendab ohusignaalina. Selle tulemusel aktiveerub vaenlane ja liigub heli allika suunas, sisenedes jahtimisrežiimi. See muudab mängija liikumise pingelisemaks ja nõuab suuremat tähelepanelikkust.
+Kaardile on paigutatud helilõkse – purustatud klaasi killud. Nendele astudes kostab heli, mida AI tõlgendab ohusignaalina. Selle tulemusel aktiveerub vaenlane ja liigub heli allika suunas. See muudab mängija liikumise pingelisemaks ja nõuab suuremat tähelepanelikkust.
 
 ## Võtme osad
 
