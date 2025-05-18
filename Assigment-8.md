@@ -40,7 +40,7 @@ Nüüd ei liigu vaenlase AI enam niisama ringi, vaid patrullib kindlal alal, kun
 
 ## Peidukohad
 
-Objektid, nagu kapid ja voodite alused, on nüüd esile tõstetud puhta valge kontuuriga, et neid oleks hõlpsam märgata. Kui mängija läheneb kappide juurde siis ilmub ekraanile vilkuv hoiatus „HIDE!!!“, mis juhib tähelepanu peitmiskohale. Uue kasutajaliidese nupu „Hide“ abil saab tegelane koheselt varjuda – see muudab varjumise intuitiivseks ja kiireks. Lisaks oleme parandanud kaamera fikseerimise logikat, voodi all peitmisel kaamera ei lange tekstuuride alla.
+Objektid, nagu kapid ja voodite alused, on nüüd esile tõstetud puhta valge kontuuriga, et neid oleks hõlpsam märgata. Kui mängija läheneb kappide juurde siis ilmub ekraanile vilkuv hoiatus „HIDE!!!“, mis juhib tähelepanu peitmiskohale. Uue kasutajaliidese nupu „Hide“ abil saab tegelane koheselt varjuda – see muudab varjumise intuitiivseks ja kiireks. Lisaks oleme parandanud kaamera fikseerimise logikat, voodi all peitmisel kaamera nüüd ei lange tekstuuride alla.
 
 ## Asukoha salvestamine ja laadimine
 
