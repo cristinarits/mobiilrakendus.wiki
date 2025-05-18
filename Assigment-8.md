@@ -18,7 +18,7 @@ Kaardile on paigutatud helilõkse – purustatud klaasi killud. Nendele astudes 
 
 ## Võtme osad
 
-Mängu läbimiseks peab mängija leidma kolm võtme osa, mis on kaardile laiali paigutatud. Alles pärast kõigi tükkide kogumist saab mängija ukse avada ja majast põgeneda. Hetkel on võtmeosad visuaalselt olemas, kuid nende korjamise süsteem ei ole veel rakendatud – arendus on pooleli.
+Mängu läbimiseks peab mängija leidma kolm võtme osa, mis on kaardile laiali paigutatud. Alles pärast kõigi tükkide kogumist saab mängija mängu lõpetada. Hetkel on võtmeosad visuaalselt olemas, kuid nende korjamise süsteem ei ole veel rakendatud – arendus on pooleli.
 
 ## Mängu lõpp
 
@@ -40,7 +40,7 @@ Nüüd ei liigu vaenlase AI enam niisama ringi, vaid patrullib kindlal alal, kun
 
 ## Peidukohad
 
-Objektid, nagu kapid ja vood on nüüd esile tõstetud puhta valge kontuuriga, et neid oleks hõlpsam märgata. Kui mängija läheneb kappide juurde siis ilmub ekraanile vilkuv hoiatus „HIDE!!!“, mis juhib tähelepanu peitmiskohale. Uue kasutajaliidese nupu „Hide“ abil saab tegelane koheselt varjuda – see muudab varjumise intuitiivseks ja kiireks. Lisaks oleme parandanud kaamera fikseerimise logikat, voodi all peitmisel kaamera nüüd ei lange tekstuuride alla.
+Objektid, nagu kapid ja voodi on nüüd esile tõstetud puhta valge kontuuriga, et neid oleks hõlpsam märgata. Kui mängija läheneb kappide juurde siis ilmub ekraanile vilkuv hoiatus „HIDE!!!“, mis juhib tähelepanu peitmiskohale. Uue kasutajaliidese nupu „Hide“ abil saab tegelane koheselt varjuda – see muudab varjumise intuitiivseks ja kiireks. Lisaks oleme parandanud kaamera fikseerimise logikat, voodi all peitmisel kaamera nüüd ei lange tekstuuride alla.
 
 ## Asukoha salvestamine ja laadimine
 
@@ -52,7 +52,7 @@ Lisatud on asukoha salvestamise ja laadimise võimalus. Nüüdsest saab mängija
 
 ## Võtmed ja progress
 
-Võtmesüsteem on natuke uuendatud: varasemad kolm võtme osa on asendatud kolme täisvõtmega. Igal võtmelt on nüüd valge kontuur, mis muudab need keskkonnas hõlpsasti märgatavaks. Kasutajaliides kuvab reaalajas, mitu võtit mängija on kogunud. Kui ekraanil ilmub näit „3 / 3“, käivitub automaatselt lõppstseen, mis tähendab, et mäng lõppes.
+Võtmesüsteem on natuke uuendatud: varasemad kolm võtmeosa on nüüd asendatud kolme täisvõtmega, mille mängija peab koguma. Selle eesmärgi kohta saab mängija teada, lugedes ekraani ülaosas kuvatavat mänguülesannet.
 
 ## Kokkuvõte
 
