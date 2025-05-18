@@ -34,6 +34,29 @@ Mäng töötab füüsilises seadmes korralikult
 
 # UPDATE! Lõpuprojekti lõppversioon (19.05.2025)
 
+## Vaenlase AI muudatused
+
+Nüüd ei liigu vaenlase AI enam niisama ringi, vaid patrullib kindlal alal, kuni kuuleb päästiku (trigger’i) aktiveerumist — mängija astub klaasikildudele. Seejärel suundub AI heli ehk mängija poole. Kui mängija jõuab peitu (kappi või voodi alla), kaotab AI sihtmärgi ja lõpetab jälitamise.
+
+## Peidukohtade muudatused
+
+Objektid, nagu kapid ja voodite alused, on nüüd esile tõstetud puhta valge kontuuriga, et neid oleks hõlpsam märgata. Kui mängija neile läheneb, ilmub ekraanile vilkuv hoiatus „HIDE!!!“, mis juhib tähelepanu peitmiskohale. Uue kasutajaliidese nupu „Hide“ abil saab tegelane koheselt varjuda – see muudab varjumise intuitiivseks ja kiireks. Lisaks oleme parandanud kaamera fikseerimise logikat, voodi all peitmisel kaamera ei lange tekstuuride alla.
+
+## Asukoha salvestamine ja laadimine
+
+Lisatud on asukoha salvestamise ja laadimise võimalus. Nüüdsest saab mängija salvestada oma asukoha nupuga “Save” ning laadida selle nupuga “Load”. Viimati salvestatud asukohta saab laadida ka pärast mängust väljumist.
+
+## Algus- ja lõppstseenid
+
+Мängu on lisatud algusstseen ja lõppstseen. Algusstseen loob atmosfääri enne mängu algust, samas kui lõppstseen annab sündmustele selgitava lõpetuse. Need osad muudavad mängu terviklikumaks.
+
+## Võtmed ja progress
+
+Võtmesüsteem on natuke uuendatud: varasemad kolm võtmetükki on asendatud kolme täisvõtmega. Igal võtmelt on nüüd valge kontuur, mis muudab need keskkonnas hõlpsasti märgatavaks. Kasutajaliides kuvab reaalajas, mitu võtit mängija on kogunud. Kui ekraanil ilmub näit „3 / 3“, käivitub automaatselt lõppstseen, mis tähendab, et mäng lõppes.
+
+## Kokkuvõte
+
+Kõik põhimehaanika – algus → mängu protsess→ lõpp – töötab stabiilselt mobiilseadmetes.
 
 
 
