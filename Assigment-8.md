@@ -34,11 +34,11 @@ Mäng töötab füüsilises seadmes korralikult
 
 # UPDATE! Lõpuprojekti lõppversioon (19.05.2025)
 
-## Vaenlase AI muudatused
+## Vaenlase AI 
 
 Nüüd ei liigu vaenlase AI enam niisama ringi, vaid patrullib kindlal alal, kuni kuuleb päästiku (trigger’i) aktiveerumist — mängija astub klaasikildudele. Seejärel suundub AI heli ehk mängija poole. Kui mängija jõuab peitu (kappi või voodi alla), kaotab AI sihtmärgi ja lõpetab jälitamise.
 
-## Peidukohtade muudatused
+## Peidukohad
 
 Objektid, nagu kapid ja voodite alused, on nüüd esile tõstetud puhta valge kontuuriga, et neid oleks hõlpsam märgata. Kui mängija läheneb kappide juurde siis ilmub ekraanile vilkuv hoiatus „HIDE!!!“, mis juhib tähelepanu peitmiskohale. Uue kasutajaliidese nupu „Hide“ abil saab tegelane koheselt varjuda – see muudab varjumise intuitiivseks ja kiireks. Lisaks oleme parandanud kaamera fikseerimise logikat, voodi all peitmisel kaamera ei lange tekstuuride alla.
 
