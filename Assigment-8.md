@@ -52,7 +52,7 @@ Lisatud on asukoha salvestamise ja laadimise võimalus. Nüüdsest saab mängija
 
 ## Võtmed ja progress
 
-Võtmesüsteem on natuke uuendatud: varasemad kolm võtmetükki on asendatud kolme täisvõtmega. Igal võtmelt on nüüd valge kontuur, mis muudab need keskkonnas hõlpsasti märgatavaks. Kasutajaliides kuvab reaalajas, mitu võtit mängija on kogunud. Kui ekraanil ilmub näit „3 / 3“, käivitub automaatselt lõppstseen, mis tähendab, et mäng lõppes.
+Võtmesüsteem on natuke uuendatud: varasemad kolm võtme osa on asendatud kolme täisvõtmega. Igal võtmelt on nüüd valge kontuur, mis muudab need keskkonnas hõlpsasti märgatavaks. Kasutajaliides kuvab reaalajas, mitu võtit mängija on kogunud. Kui ekraanil ilmub näit „3 / 3“, käivitub automaatselt lõppstseen, mis tähendab, et mäng lõppes.
 
 ## Kokkuvõte
 
